@@ -1,0 +1,1105 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="kindly.css">
+</helmet>
+<svg aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="position:absolute;width:0;height:0;overflow:hidden">
+  <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></symbol>
+  <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5"></path><path d="m12 19-7-7 7-7"></path></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></symbol>
+  <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M10.268 21a2 2 0 0 0 3.464 0"></path><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"></path></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></symbol>
+  <symbol id="i-book-open" viewBox="0 0 24 24"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></symbol>
+  <symbol id="i-message-circle" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></symbol>
+  <symbol id="i-clock-3" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6h4.5"></path></symbol>
+  <symbol id="i-user-round" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"></circle><path d="M20 21a8 8 0 0 0-16 0"></path></symbol>
+  <symbol id="i-settings-2" viewBox="0 0 24 24"><path d="M20 7h-9"></path><path d="M14 17H5"></path><circle cx="17" cy="17" r="3"></circle><circle cx="7" cy="7" r="3"></circle></symbol>
+  <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path><path d="M20 3v4"></path><path d="M22 5h-4"></path><path d="M4 17v2"></path><path d="M5 18H3"></path></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="m6 3 14 9-14 9z"></path></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"></path><path d="M12 5v14"></path></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></symbol>
+  <symbol id="i-more" viewBox="0 0 24 24"><circle cx="12" cy="12" r="1"></circle><circle cx="19" cy="12" r="1"></circle><circle cx="5" cy="12" r="1"></circle></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><path d="M12 17h.01"></path></symbol>
+  <symbol id="i-bathroom" viewBox="0 0 24 24"><rect x="4" y="2.5" width="16" height="19" rx="2"></rect><circle cx="15.5" cy="12" r="1.2"></circle></symbol>
+  <symbol id="i-droplet" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"></path></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><rect x="7" y="4.5" width="3.5" height="15" rx="1.5"></rect><rect x="13.5" y="4.5" width="3.5" height="15" rx="1.5"></rect></symbol>
+  <symbol id="i-hurt" viewBox="0 0 24 24"><rect x="1.5" y="8" width="21" height="8" rx="4" transform="rotate(-45 12 12)"></rect><circle cx="12" cy="12" r="1"></circle></symbol>
+  <symbol id="i-breath" viewBox="0 0 24 24"><path d="M12.8 19.6A2 2 0 1 0 14 16H2"></path><path d="M17.5 8a2.5 2.5 0 1 1 2 4H2"></path><path d="M9.8 4.4A2 2 0 1 1 11 8H2"></path></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="M12 8v4"></path><path d="M12 16h.01"></path></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></symbol>
+  <symbol id="i-loader" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-6.219-8.56"></path></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"></path><path d="M21 3v5h-5"></path><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"></path><path d="M8 16H3v5"></path></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M18 21a8 8 0 0 0-16 0"></path><circle cx="10" cy="8" r="5"></circle><path d="M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3"></path></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></symbol>
+  <symbol id="i-x-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="m15 9-6 6"></path><path d="m9 9 6 6"></path></symbol>
+  <symbol id="i-offline" viewBox="0 0 24 24"><path d="M12 20h.01"></path><path d="M8.5 16.429a5 5 0 0 1 7 0"></path><path d="M5 12.859a10 10 0 0 1 5.17-2.69"></path><path d="M19 12.859a10 10 0 0 0-2.007-1.523"></path><path d="M2 8.82a15 15 0 0 1 4.177-2.643"></path><path d="M22 8.82a15 15 0 0 0-11.288-3.764"></path><path d="m2 2 20 20"></path></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v4"></path><path d="M12 16h.01"></path></symbol>
+</svg>
+
+<sc-if value="{{ isAuth }}">
+<main class="auth-page">
+  <div class="auth-card">
+    <span class="onboarding-brand"><span class="brand-mark"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" stroke="none"><use href="#i-heart"></use></svg></span> Kindly</span>
+    <div class="auth-copy"><span class="eyebrow">A SOFTER START</span><h1>{{ authHeading }}</h1><p>{{ authCopy }}</p></div>
+    <form onSubmit="{{ authSubmit }}">
+      <label for="auth-email">Email address</label>
+      <input id="auth-email" type="email" value="{{ authEmail }}" onChange="{{ onAuthEmail }}" required="{{ true }}" placeholder="you@example.com" />
+      <label for="auth-password">Password</label>
+      <input id="auth-password" type="password" value="{{ authPassword }}" onChange="{{ onAuthPassword }}" required="{{ true }}" placeholder="At least 8 characters" minLength="{{ 8 }}" />
+      <button class="button coral full" type="submit">{{ authCta }} <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow-right"></use></svg></button>
+    </form>
+    <button class="auth-switch" onClick="{{ toggleAuthMode }}">{{ authSwitch }}</button>
+  </div>
+  <div class="auth-art"><span class="eyebrow">KINDLY IS FOR</span><h2>Small moments that feel a little easier.</h2></div>
+</main>
+</sc-if>
+
+<sc-if value="{{ isOnboarding }}">
+<main class="onboarding-page">
+  <header class="onboarding-top">
+    <span class="onboarding-brand"><span class="brand-mark"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" stroke="none"><use href="#i-heart"></use></svg></span> Kindly</span>
+    <span class="onboarding-progress">{{ obStepLabel }}</span>
+  </header>
+  <div class="onboarding-layout">
+    <aside class="onboarding-aside">
+      <div class="onboarding-sun"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-sparkles"></use></svg></div>
+      <span class="eyebrow">A SOFTER START</span>
+      <h1>Let&rsquo;s make more good days.</h1>
+      <p>Kindly helps you prepare, communicate, and connect in ways that feel right for your family.</p>
+      <div class="onboarding-steps" aria-label="Onboarding progress">
+        <div class="{{ obCls0 }}">
+          <span>
+            <sc-if value="{{ obDone0 }}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"></use></svg></sc-if>
+            <sc-if value="{{ obTodo0 }}">1</sc-if>
+          </span>
+          <div><b>Let us get to know you both</b><small>Your name and your child&rsquo;s name help Kindly feel more personal.</small></div>
+        </div>
+        <div class="{{ obCls1 }}">
+          <span>
+            <sc-if value="{{ obDone1 }}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"></use></svg></sc-if>
+            <sc-if value="{{ obTodo1 }}">2</sc-if>
+          </span>
+          <div><b>Choose what helps</b><small>Pick the supports that make everyday moments easier.</small></div>
+        </div>
+        <div class="{{ obCls2 }}">
+          <span>3</span>
+          <div><b>You are ready</b><small>We will use this to shape stories, routines, and requests.</small></div>
+        </div>
+      </div>
+    </aside>
+    <section class="onboarding-card" aria-labelledby="onboarding-title">
+      <sc-if value="{{ obStep0 }}">
+      <div class="onboarding-form">
+        <span class="eyebrow">FIRST, A LITTLE ABOUT YOU BOTH</span>
+        <h2 id="onboarding-title">Who is here today?</h2>
+        <p class="onboarding-copy">Your name lets your child see who is helping. Your child&rsquo;s name makes this space feel like theirs. You can change either one later.</p>
+        <div class="field-block">
+          <label for="caregiver-name">Your preferred name</label>
+          <input id="caregiver-name" value="{{ cgDraft }}" onChange="{{ onCgInput }}" placeholder="e.g. Mum, Priya, Mr. O&rsquo;Neill" autoComplete="off" required="{{ true }}" aria-required="true" aria-invalid="{{ cgInvalid }}" aria-describedby="caregiver-name-help" />
+          <sc-if value="{{ cgOk }}"><small class="field-hint" id="caregiver-name-help">This is what your child will see when you answer a request.</small></sc-if>
+          <sc-if value="{{ cgBad }}"><span class="field-error" id="caregiver-name-help" role="alert"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-alert"></use></svg>{{ cgErr }}</span></sc-if>
+        </div>
+        <div class="field-block">
+          <label for="child-name">Your child&rsquo;s name</label>
+          <input id="child-name" value="{{ chDraft }}" onChange="{{ onChInput }}" placeholder="e.g. Ana, Léo, 小明" autoComplete="off" required="{{ true }}" aria-required="true" aria-invalid="{{ chInvalid }}" aria-describedby="child-name-help" />
+          <sc-if value="{{ chOk }}"><small class="field-hint" id="child-name-help">The name your child likes to be called.</small></sc-if>
+          <sc-if value="{{ chBad }}"><span class="field-error" id="child-name-help" role="alert"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-alert"></use></svg>{{ chErr }}</span></sc-if>
+        </div>
+        <div class="field-block">
+          <label for="trusted-name">Another trusted caregiver <span style="font-weight:600;color:var(--muted-foreground)">(optional)</span></label>
+          <input id="trusted-name" value="{{ trDraft }}" onChange="{{ onTrInput }}" placeholder="e.g. Grandma, Mr. O&rsquo;Neill" autoComplete="off" aria-describedby="trusted-name-help" />
+          <small class="field-hint" id="trusted-name-help">If you cannot answer a request in time, Kindly asks this person instead.</small>
+        </div>
+        <div class="field-block">
+          <label for="caregiver-code">Grown-up code</label>
+          <input id="caregiver-code" value="{{ pinDraft }}" onChange="{{ onPinInput }}" inputMode="numeric" autoComplete="off" maxLength="{{ 4 }}" placeholder="4 digits, e.g. 1234" required="{{ true }}" aria-required="true" aria-invalid="{{ pinInvalid }}" aria-describedby="caregiver-code-help" />
+          <sc-if value="{{ pinCodeOk }}"><small class="field-hint" id="caregiver-code-help">Four digits that unlock the caregiver view when you leave child mode. Your child can still ask for urgent help without it.</small></sc-if>
+          <sc-if value="{{ pinCodeBad }}"><span class="field-error" id="caregiver-code-help" role="alert"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-alert"></use></svg>{{ pinCodeErr }}</span></sc-if>
+        </div>
+        <div class="onboarding-note"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" stroke="none"><use href="#i-heart"></use></svg><span>We&rsquo;ll keep this space gentle, private, and yours.</span></div>
+      </div>
+      </sc-if>
+      <sc-if value="{{ obStep1 }}">
+      <div class="onboarding-form">
+        <span class="eyebrow">WHAT HELPS MOST</span>
+        <h2 id="onboarding-title">Choose a few supports.</h2>
+        <p class="onboarding-copy">There is no perfect answer. Start with what feels useful today.</p>
+        <div class="onboarding-options">
+          <sc-for list="{{ supportList }}" as="s" hint-placeholder-count="6">
+            <button type="button" class="{{ s.cls }}" style="color:#000;font-size:11px;align-items:flex-start;line-height:1.35" onClick="{{ s.toggle }}" aria-pressed="{{ s.pressed }}"><span><sc-if value="{{ s.on }}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"></use></svg></sc-if></span><b style="flex:1;min-width:0;font-weight:800;overflow-wrap:break-word;text-wrap:pretty">{{ s.label }}</b></button>
+          </sc-for>
+          <button type="button" class="{{ otherCls }}" style="color:#000;font-size:11px;align-items:flex-start;line-height:1.35" onClick="{{ toggleOther }}" aria-pressed="{{ otherPressed }}" aria-expanded="{{ otherPressed }}" aria-controls="other-support"><span><sc-if value="{{ otherOn }}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"></use></svg></sc-if></span><b style="flex:1;min-width:0;font-weight:800;overflow-wrap:break-word;text-wrap:pretty">Other</b></button>
+        </div>
+        <sc-if value="{{ otherOn }}">
+        <div class="field-block" style="margin-top:16px">
+          <label for="other-support">Another support that helps</label>
+          <input id="other-support" value="{{ otherText }}" onChange="{{ onOtherInput }}" placeholder="e.g. Noise-cancelling headphones" autoComplete="off" aria-describedby="other-support-help" />
+          <small class="field-hint" id="other-support-help">Describe it in your own words. It will show with the other supports.</small>
+        </div>
+        </sc-if>
+      </div>
+      </sc-if>
+      <sc-if value="{{ obStep2 }}">
+      <div class="onboarding-form onboarding-complete">
+        <div class="onboarding-completion-badge"><span class="onboarding-check"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"></use></svg></span><span>YOU&rsquo;RE ALL SET</span></div>
+        <h2 id="onboarding-title">Welcome to your Kindly space, {{ completeName }}.</h2>
+        <p class="onboarding-copy">We&rsquo;ll start with your chosen supports and learn what helps {{ childLabel }} along the way.</p>
+        <button type="button" class="button coral onboarding-complete-cta" onClick="{{ goToApp }}">Go to my space <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow-right"></use></svg></button>
+      </div>
+      </sc-if>
+      <sc-if value="{{ obShowActions }}">
+      <div class="onboarding-actions">
+        <button type="button" class="onboarding-back" onClick="{{ obBack }}" disabled="{{ obBackDisabled }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow-left"></use></svg> Previous</button>
+        <button type="button" class="button coral" onClick="{{ obNext }}">{{ obNextLabel }} <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow-right"></use></svg></button>
+      </div>
+      </sc-if>
+    </section>
+  </div>
+</main>
+</sc-if>
+
+<sc-if value="{{ isChild }}">
+<main class="child-mode">
+  <sc-if value="{{ pinPrompt }}">
+  <div class="pin-screen" role="group" aria-labelledby="pin-title">
+    <div class="req-hero" style="margin-left:auto;margin-right:auto"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-lock"></use></svg></div>
+    <span class="eyebrow">ADULT CHECK</span>
+    <h1 id="pin-title" style="font-size:30px;letter-spacing:-1.2px;margin:8px 0 6px">Enter the grown-up code</h1>
+    <p style="color:var(--muted-foreground);margin:0 0 4px;font-size:14px">This keeps the caregiver view private.</p>
+    <div class="pin-dots" role="status" aria-label="{{ pinDotsLabel }}"><sc-for list="{{ pinDots }}" as="d" hint-placeholder-count="4"><i class="{{ d.cls }}"></i></sc-for></div>
+    <div class="pin-pad">
+      <sc-for list="{{ pinKeys }}" as="k" hint-placeholder-count="12">
+        <button class="{{ k.cls }}" onClick="{{ k.press }}" aria-label="{{ k.aria }}">{{ k.label }}</button>
+      </sc-for>
+    </div>
+    <sc-if value="{{ pinError }}"><p class="pin-error" role="alert">That code is not right. Try again.</p></sc-if>
+    <div><button class="emergency-link" onClick="{{ goOfflineHelp }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-shield"></use></svg> I need help now</button></div>
+    <div><button class="text-button" style="margin:18px auto 0" onClick="{{ cancelPin }}">Back to my day</button></div>
+  </div>
+  </sc-if>
+  <sc-if value="{{ notPinPrompt }}" hint-placeholder-val="{{ true }}">
+  <header class="child-top">
+    <button class="child-exit" onClick="{{ requestExit }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow-left"></use></svg> Adult View</button>
+    <div class="child-avatar" aria-label="{{ childAvatarLabel }}">{{ childInitial }}</div>
+  </header>
+  <sc-if value="{{ childHome }}">
+  <div class="child-home">
+    <div class="child-greeting"><span class="eyebrow">TUESDAY</span><h1>Hi {{ childHiName }}!</h1><p>What would you like to do?</p></div>
+    <div class="child-cards">
+      <button class="child-card yellow-card"><span>☀</span><b>My day</b><small>See what&rsquo;s next</small></button>
+      <button class="child-card blue-card"><span>☁</span><b>My stories</b><small>Practice together</small></button>
+      <button class="child-card coral-card" onClick="{{ goChildHelp }}"><span>♡</span><b>I need help</b><small>Ask for what you need</small></button>
+      <button class="child-card lavender-card"><span>◒</span><b>How I feel</b><small>Share my feelings</small></button>
+    </div>
+    <sc-if value="{{ hasActiveRequest }}">
+    <button class="child-active-strip" onClick="{{ openActiveRequest }}">
+      <span class="pictogram" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><use href="{{ activeIcon }}"></use></svg></span>
+      <div><b>{{ activeStripTitle }}</b><small>{{ activeStripStatus }}</small></div>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow-right"></use></svg>
+    </button>
+    </sc-if>
+    <div class="child-footer"><span>Take your time.</span><button class="skip-button" onClick="{{ goOfflineHelp }}">Help <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-help"></use></svg></button></div>
+  </div>
+  </sc-if>
+  <sc-if value="{{ childHelp }}">
+  <div class="help-screen">
+    <button class="back-link" onClick="{{ goChildHome }}"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow-left"></use></svg> Back</button>
+    <div class="child-greeting"><span class="eyebrow">I NEED HELP WITH...</span><h1>What do you need?</h1><p>Choose one. You can change your mind.</p></div>
+    <div class="help-group">
+      <h2><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"><use href="#i-alert"></use></svg> I need help now</h2>
+      <div class="help-grid">
+        <sc-for list="{{ urgentTypes }}" as="r" hint-placeholder-count="4">
+          <button class="{{ r.cls }}" onClick="{{ r.pick }}" aria-label="{{ r.aria }}"><span class="pictogram" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"><use href="{{ r.icon }}"></use></svg></span><b>{{ r.label }}</b><small>{{ r.detail }}</small><span class="req-tag">Urgent</span></button>
+        </sc-for>
+      </div>
+    </div>
+    <div class="help-group">
+      <h2><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"><use href="#i-clock-3"></use></svg> This can wait a little</h2>
+      <div class="help-grid">
+        <sc-for list="{{ calmTypes }}" as="r" hint-placeholder-count="4">
+          <button class="{{ r.cls }}" onClick="{{ r.pick }}" aria-label="{{ r.aria }}"><span class="pictogram" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"><use href="{{ r.icon }}"></use></svg></span><b>{{ r.label }}</b><small>{{ r.detail }}</small><span class="req-tag">Can wait</span></button>
+        </sc-for>
+      </div>
+    </div>
+  </div>
+  </sc-if>
+  <sc-if value="{{ childRequest }}">
+  <div class="sent-screen">
+    <div class="{{ reqHeroCls }}" aria-hidden="true"><svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="{{ reqHeroSpin }}"><use href="{{ reqHeroIcon }}"></use></svg></div>
+    <span class="{{ statusLineCls }}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"><use href="{{ statusIcon }}"></use></svg>{{ statusText }}</span>
+    <h1 aria-live="polite">{{ reqHeading }}</h1>
+    <p>{{ reqBody }}</p>
+    <sc-if value="{{ showTimer }}">
+    <div class="timer-block">
+      <div class="timer-head"><span>{{ timerLabel }}</span><span aria-hidden="true">{{ timerClock }}</span></div>
+      <div class="timer-track" role="progressbar" aria-label="{{ timerAria }}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="{{ timerPercentNum }}"><div class="timer-fill" style="{{ timerFillStyle }}"></div></div>
+    </div>
+    </sc-if>
+    <sc-if value="{{ showOfflineSteps }}">
+    <ul class="offline-steps">
+      <sc-for list="{{ offlineSteps }}" as="o" hint-placeholder-count="2">
+        <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><use href="{{ o.icon }}"></use></svg><span>{{ o.text }}</span></li>
+      </sc-for>
+    </ul>
+    </sc-if>
+    <div class="big-actions">
+      <sc-for list="{{ childActions }}" as="a" hint-placeholder-count="2">
+        <button class="{{ a.cls }}" onClick="{{ a.act }}" disabled="{{ a.disabled }}"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><use href="{{ a.icon }}"></use></svg> {{ a.label }}</button>
+      </sc-for>
+    </div>
+  </div>
+  </sc-if>
+  <sc-if value="{{ childOffline }}">
+  <div class="sent-screen">
+    <div class="req-hero urgent" aria-hidden="true"><svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-shield"></use></svg></div>
+    <span class="eyebrow">HELP RIGHT NOW</span>
+    <h1>Find a grown-up near you.</h1>
+    <p>You do not have to wait for the app. Do one of these.</p>
+    <ul class="offline-steps">
+      <sc-for list="{{ offlineSteps }}" as="o" hint-placeholder-count="2">
+        <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><use href="{{ o.icon }}"></use></svg><span>{{ o.text }}</span></li>
+      </sc-for>
+    </ul>
+    <div class="big-actions"><button class="button ghost big" onClick="{{ goChildHome }}"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow-left"></use></svg> Back to my day</button></div>
+  </div>
+  </sc-if>
+  </sc-if>
+</main>
+</sc-if>
+
+<sc-if value="{{ isApp }}" hint-placeholder-val="{{ true }}">
+<main class="app-shell">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none"><use href="#i-heart"></use></svg></div><span>Kindly</span></div>
+    <button class="profile-mini" onClick="{{ goProfile }}" aria-label="Open profile"><div class="avatar" aria-hidden="true">{{ childInitial }}</div><div><strong>{{ spaceTitle }}</strong><small>{{ caregiverSubtitle }}</small></div><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron-down"></use></svg></button>
+    <nav aria-label="Main navigation">
+      <button class="{{ navHome }}" onClick="{{ goHome }}" aria-label="Home"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-home"></use></svg><span>Home</span><span class="nav-tooltip" role="tooltip">Home</span></button>
+      <button class="{{ navStories }}" onClick="{{ goStories }}" aria-label="Stories"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-book-open"></use></svg><span>Stories</span><span class="nav-tooltip" role="tooltip">Stories</span></button>
+      <button class="{{ navRequests }}" onClick="{{ goRequests }}" aria-label="Requests"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-message-circle"></use></svg><span>Requests</span><sc-if value="{{ pending }}"><b class="nav-badge">1</b></sc-if><span class="nav-tooltip" role="tooltip">Requests</span></button>
+      <button class="{{ navRoutines }}" onClick="{{ goRoutines }}" aria-label="Routines"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-clock-3"></use></svg><span>Routines</span><span class="nav-tooltip" role="tooltip">Routines</span></button>
+      <button class="{{ navProfile }}" onClick="{{ goProfile }}" aria-label="Profile"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-user-round"></use></svg><span>Profile</span><span class="nav-tooltip" role="tooltip">Profile</span></button>
+    </nav>
+    <div class="sidebar-bottom">
+      <button class="{{ navSettings }}" onClick="{{ goSettings }}" aria-label="Settings"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-settings-2"></use></svg><span>Settings</span><span class="nav-tooltip" role="tooltip">Settings</span></button>
+      <div class="made-for"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-sparkles"></use></svg><span>Made for<br /><strong>more good days</strong></span></div>
+    </div>
+  </aside>
+  <section class="main-content">
+    <header class="topbar">
+      <div><span class="mobile-brand">Kindly</span><p class="date-label">Tuesday, October 15, 2024</p><h1>{{ headerTitle }}</h1></div>
+      <div class="top-actions">
+        <div class="notification-wrap">
+          <button aria-label="Notifications" class="icon-button" onClick="{{ toggleNotif }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-bell"></use></svg><sc-if value="{{ pending }}"><b class="notification-dot"></b></sc-if></button>
+          <sc-if value="{{ notifOpen }}">
+            <div class="notification-popover" role="dialog" aria-label="Notifications"><b>Notifications</b><p>{{ notifText }}</p><sc-if value="{{ generated }}"><p>Your new story is ready to read.</p></sc-if><button class="text-button" onClick="{{ closeNotif }}">Close</button></div>
+          </sc-if>
+        </div>
+        <button class="avatar large profile-trigger" aria-label="{{ caregiverAvatarLabel }}" onClick="{{ goProfile }}">{{ caregiverInitial }}</button>
+      </div>
+    </header>
+
+    <sc-if value="{{ hasActiveRequest }}">
+    <div class="content-wrap" style="padding-bottom:0">
+      <div class="req-banner" role="status">
+        <span class="pictogram" style="background:#fff" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><use href="{{ activeIcon }}"></use></svg></span>
+        <div class="req-banner-main"><b>{{ bannerTitle }}</b><small>{{ bannerDetail }}</small></div>
+        <span class="{{ bannerStatusCls }}"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="{{ statusIcon }}"></use></svg>{{ statusText }}</span>
+        <button class="button coral" onClick="{{ goRequests }}">Open</button>
+      </div>
+    </div>
+    </sc-if>
+
+    <sc-if value="{{ isHome }}">
+    <div class="content-wrap">
+      <sc-if value="{{ showJourney }}" hint-placeholder-val="{{ true }}">
+      <div class="journey"><div class="journey-line"></div><div class="journey-step done"><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"></use></svg></span><div><b>Prepare</b><small>Make a plan</small></div></div><div class="journey-step current"><span>2</span><div><b>Communicate</b><small>Find the words</small></div></div><div class="journey-step"><span>3</span><div><b>Connect</b><small>Feel understood</small></div></div></div>
+      </sc-if>
+      <div class="hero-grid">
+        <div class="welcome-card"><span class="eyebrow">TODAY&rsquo;S LITTLE WIN</span><h2>Small steps count.</h2><p>One prepared moment can make the whole day feel easier.</p><button class="button coral" onClick="{{ openChildMode }}">Try child mode <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow-right"></use></svg></button></div>
+        <div class="today-card"><div class="card-heading"><div><span class="eyebrow">UP NEXT</span><h3>Getting ready for school</h3></div><button aria-label="More options" class="icon-button"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-more"></use></svg></button></div><div class="routine-row"><div class="routine-icon yellow-bg">☀</div><div><b>Morning check-in</b><small>Now · 3 steps</small></div><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" stroke="none"><use href="#i-play"></use></svg></div><div class="routine-row"><div class="routine-icon blue-bg">◒</div><div><b>Pack my bag</b><small>8:30 AM · 5 steps</small></div><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron-down"></use></svg></div></div>
+      </div>
+      <div class="section-title split"><div><span class="eyebrow">YOUR TOOLKIT</span><h2>What would help today?</h2></div><button class="text-button" onClick="{{ goStories }}">See all <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow-right"></use></svg></button></div>
+      <div class="tool-grid"><button class="tool-card peach"><div class="tool-art">✦</div><b>Prepare for a situation</b><span>Make a simple plan together</span></button><button class="tool-card lavender" onClick="{{ openChildMode }}"><div class="tool-art">☁</div><b>Practice communication</b><span>Try words, pictures, or gestures</span></button><button class="tool-card mint" onClick="{{ goRoutines }}"><div class="tool-art">☼</div><b>Build a routine</b><span>Make the next step clearer</span></button></div>
+      <div id="prepare" class="prepare-layout">
+        <div class="prepare-form">
+          <div class="section-title"><span class="eyebrow">PREPARE TOGETHER</span><h2>A little planning can help a lot.</h2><p>Choose a situation and we&rsquo;ll make a gentle practice story.</p></div>
+          <label>What are you getting ready for?</label>
+          <div class="chip-wrap"><sc-for list="{{ situationChips }}" as="c" hint-placeholder-count="5"><button class="{{ c.cls }}" onClick="{{ c.pick }}">{{ c.label }}</button></sc-for></div>
+          <sc-if value="{{ situationOtherOpen }}">
+          <div class="other-field">
+            <label for="situation-other" style="margin:0 0 8px">What are you getting ready for?</label>
+            <input id="situation-other" value="{{ situationOther }}" onChange="{{ onSituationOther }}" placeholder="e.g. A busy grocery store" autoComplete="off" aria-describedby="situation-other-help" />
+            <small id="situation-other-help">A few words is plenty. We&rsquo;ll use this in the story.</small>
+          </div>
+          </sc-if>
+          <label>How new does this feel?</label>
+          <div class="chip-wrap"><sc-for list="{{ difficultyChips }}" as="c" hint-placeholder-count="3"><button class="{{ c.cls }}" onClick="{{ c.pick }}">{{ c.label }}</button></sc-for></div>
+          <label>What would feel best?</label>
+          <div class="format-list"><sc-for list="{{ formatChips }}" as="c" hint-placeholder-count="3"><button class="{{ c.cls }}" onClick="{{ c.pick }}"><span class="radio"></span>{{ c.label }}<small>{{ c.detail }}</small></button></sc-for></div>
+          <button class="button yellow" onClick="{{ makeStory }}"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-sparkles"></use></svg> Make my story</button>
+        </div>
+        <div class="story-preview">
+          <sc-if value="{{ generated }}">
+            <div class="preview-top"><span class="eyebrow">{{ storyEyebrow }}</span><button class="close-preview" onClick="{{ closePreview }}"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-x"></use></svg></button></div>
+            <div class="story-illustration">☀<span>✦</span></div>
+            <h3>{{ storyTitle }}</h3>
+            <p>Sometimes a new place feels big. I can look, listen, and take one small step.</p>
+            <div class="story-controls"><button>←</button><span>1 of 4</span><button>→</button></div>
+            <button class="button coral full" onClick="{{ openChildMode }}">Preview child mode <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow-right"></use></svg></button>
+          </sc-if>
+          <sc-if value="{{ notGenerated }}" hint-placeholder-val="{{ true }}">
+            <div class="empty-preview"><div class="preview-dots">✦</div><h3>Your story will appear here</h3><p>Pick a few options on the left, then make a story to practice together.</p></div>
+          </sc-if>
+        </div>
+      </div>
+      <div class="recent-header"><div class="section-title"><span class="eyebrow">STAY CONNECTED</span><h2>Recent requests</h2></div><button class="text-button" onClick="{{ goRequests }}">View requests <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow-right"></use></svg></button></div>
+      <div class="request-card"><div class="request-avatar" aria-hidden="true">{{ childInitial }}</div><div><b>{{ recentTitle }}</b><p>{{ recentDetail }}</p></div><span class="{{ recentStatusCls }}">{{ recentStatus }}</span></div>
+    </div>
+    </sc-if>
+
+    <sc-if value="{{ isStories }}">
+    <div class="content-wrap">
+      <div class="section-title"><span class="eyebrow">{{ libraryEyebrow }}</span><h2>Stories for everyday moments</h2><p>Short, gentle ways to make unfamiliar moments feel more familiar.</p></div>
+      <div class="library-hero"><div><span class="eyebrow">FEATURED STORY</span><h2>{{ featuredStory }}</h2><p>Take it one step at a time. There is always a way to pause.</p><button class="button coral" onClick="{{ openChildMode }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="none"><use href="#i-play"></use></svg> Read together</button></div><div class="large-art">☀</div></div>
+      <div class="story-list">
+        <div class="story-row"><div class="story-thumb thumb-0">♡</div><div><b>A trip to the doctor</b><small>3 pages · 2 min</small></div><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow-right"></use></svg></div>
+        <div class="story-row"><div class="story-thumb thumb-1">↻</div><div><b>When plans change</b><small>4 pages · 2 min</small></div><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow-right"></use></svg></div>
+        <div class="story-row"><div class="story-thumb thumb-2">☁</div><div><b>Finding a quiet place</b><small>5 pages · 2 min</small></div><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow-right"></use></svg></div>
+      </div>
+    </div>
+    </sc-if>
+
+    <sc-if value="{{ isRequests }}">
+    <div class="content-wrap">
+      <div class="section-title"><span class="eyebrow">STAY CONNECTED</span><h2>Requests</h2><p>{{ requestsDetail }}</p></div>
+      <sc-if value="{{ hasRequestRecord }}">
+      <div class="inbox-card">
+        <div class="request-avatar" aria-hidden="true">{{ childInitial }}</div>
+        <div class="inbox-main">
+          <div class="inbox-title"><b>{{ inboxTitle }}</b><span class="{{ inboxStatusCls }}"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><use href="{{ statusIcon }}"></use></svg>{{ statusText }}</span></div>
+          <h3>{{ inboxRequestLabel }}</h3>
+          <p>{{ inboxDetail }}</p>
+          <div class="lifecycle" aria-label="Request progress">
+            <sc-for list="{{ lifecycle }}" as="l" hint-placeholder-count="5">
+              <span class="{{ l.cls }}">{{ l.label }}</span>
+            </sc-for>
+          </div>
+          <div class="meta-grid">
+            <sc-for list="{{ requestMeta }}" as="m" hint-placeholder-count="6">
+              <div><span>{{ m.label }}</span><b>{{ m.value }}</b></div>
+            </sc-for>
+          </div>
+          <sc-if value="{{ hasEscalations }}">
+          <ul class="escalation-log">
+            <sc-for list="{{ escalationLog }}" as="e" hint-placeholder-count="2">
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-users"></use></svg><span>{{ e }}</span></li>
+            </sc-for>
+          </ul>
+          </sc-if>
+          <sc-if value="{{ handledElsewhere }}">
+          <div class="note-strip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-users"></use></svg><span>{{ handledElsewhereNote }}</span></div>
+          </sc-if>
+          <sc-if value="{{ showCaregiverActions }}">
+          <div class="inbox-actions">
+            <sc-for list="{{ caregiverActions }}" as="a" hint-placeholder-count="3">
+              <button class="{{ a.cls }}" onClick="{{ a.act }}" disabled="{{ a.disabled }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><use href="{{ a.icon }}"></use></svg> {{ a.label }}</button>
+            </sc-for>
+          </div>
+          </sc-if>
+          <sc-if value="{{ confirmResolve }}">
+          <div class="confirm-strip" role="alertdialog" aria-label="Confirm resolving an urgent request">
+            <b>{{ confirmResolveText }}</b>
+            <button class="button coral" onClick="{{ doResolve }}">Yes, it is resolved</button>
+            <button class="button secondary" onClick="{{ cancelResolve }}">Not yet</button>
+          </div>
+          </sc-if>
+          <sc-if value="{{ isClosedRequest }}">
+          <div class="inbox-actions"><button class="button secondary" onClick="{{ clearRequest }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-check"></use></svg> Clear from inbox</button></div>
+          </sc-if>
+        </div>
+      </div>
+      </sc-if>
+      <sc-if value="{{ noRequestRecord }}">
+      <div class="blank-state"><div class="blank-icon"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-message-circle"></use></svg></div><h3>All quiet for now</h3><p>{{ blankDetail }}</p></div>
+      </sc-if>
+    </div>
+    </sc-if>
+
+    <sc-if value="{{ isRoutines }}">
+    <div class="content-wrap">
+      <div class="section-title"><span class="eyebrow">ROUTINES</span><h2>A softer rhythm</h2><p>Create predictable routines that leave room for the day to change.</p></div>
+      <div class="routine-list">
+        <div class="routine-large"><div class="routine-icon yellow-bg"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-clock-3"></use></svg></div><div><b>Morning check-in</b><small>Every weekday · 7:30 AM</small></div><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron-down"></use></svg></div>
+        <div class="routine-large"><div class="routine-icon yellow-bg"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-clock-3"></use></svg></div><div><b>Getting ready for school</b><small>A gentle sequence of steps</small></div><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron-down"></use></svg></div>
+        <div class="routine-large"><div class="routine-icon yellow-bg"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-clock-3"></use></svg></div><div><b>Wind-down time</b><small>A gentle sequence of steps</small></div><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-chevron-down"></use></svg></div>
+        <button class="button yellow"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-plus"></use></svg> Add a routine</button>
+      </div>
+    </div>
+    </sc-if>
+
+    <sc-if value="{{ isProfile }}">
+    <div class="content-wrap">
+      <div class="section-title"><span class="eyebrow">{{ profileEyebrow }}</span><h2>What helps {{ childLabel }} feel safe</h2><p>These preferences are here to guide every little moment.</p></div>
+      <div class="profile-card">
+        <div class="profile-banner"><div class="avatar profile-avatar" aria-hidden="true">{{ childInitial }}</div><div><h2>{{ childHeading }}</h2><p>Curious, thoughtful, and growing every day.</p></div><button class="button secondary">Edit profile</button></div>
+        <div class="preference-grid">
+          <div><span class="eyebrow">SENSORY PREFERENCES</span><h3>Things that help</h3><div class="preference-tags"><sc-for list="{{ sensoryTags }}" as="t" hint-placeholder-count="4"><span>{{ t }}</span></sc-for></div></div>
+          <div><span class="eyebrow">COMMUNICATION</span><h3>{{ communicationTitle }}</h3><div class="preference-tags"><span>Words</span><span>Pictures</span><span>Gestures</span></div></div>
+        </div>
+      </div>
+      <div class="section-title"><span class="eyebrow">CAREGIVER</span><h2>Who is helping</h2><p>Your name is what {{ childLabel }} sees when a request is answered.</p></div>
+      <div class="settings-list"><div class="settings-row"><div style="display:flex;align-items:center;gap:13px"><div class="avatar" aria-hidden="true">{{ caregiverInitial }}</div><div><b>{{ caregiverHeading }}</b><small>{{ caregiverRoleLine }}</small></div></div><button class="button secondary" onClick="{{ editCaregiver }}">Change name</button></div></div>
+    </div>
+    </sc-if>
+
+    <sc-if value="{{ isSettings }}">
+    <div class="content-wrap">
+      <div class="section-title"><span class="eyebrow">YOUR SPACE</span><h2>Settings</h2><p>Keep Kindly feeling calm, private, and useful for your family.</p></div>
+      <div class="settings-list">
+        <div class="settings-row"><div><b>Notifications</b><small>Stay updated when stories finish and requests arrive.</small></div><span class="status quiet">On</span></div>
+        <div class="settings-row"><div><b>Child mode</b><small>Use the simple communication view from the Home page.</small></div><span class="status quiet">Ready</span></div>
+        <div class="settings-row"><div><b>Names</b><small>{{ settingsNamesLine }}</small></div><button class="button secondary" onClick="{{ editCaregiver }}">Edit names</button></div>
+        <div class="settings-row"><div><b>Log out</b><small>{{ signOutLine }}</small></div><button class="button secondary" onClick="{{ signOut }}">Log out</button></div>
+        <div class="settings-row"><div><b>Reset local space</b><small>Clear this profile and start onboarding again.</small></div><button class="button secondary" onClick="{{ resetSpace }}">Reset</button></div>
+      </div>
+    </div>
+    </sc-if>
+  </section>
+</main>
+</sc-if>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;startScreen&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;auto&quot;,&quot;auth&quot;,&quot;onboarding&quot;,&quot;app&quot;,&quot;child&quot;],&quot;default&quot;:&quot;auth&quot;,&quot;tsType&quot;:&quot;'auto'|'auth'|'onboarding'|'app'|'child'&quot;,&quot;section&quot;:&quot;Preview&quot;},&quot;connection&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;online&quot;,&quot;offline&quot;],&quot;default&quot;:&quot;online&quot;,&quot;tsType&quot;:&quot;'online'|'offline'&quot;,&quot;section&quot;:&quot;Requests&quot;},&quot;escalateAfterSec&quot;:{&quot;editor&quot;:&quot;range&quot;,&quot;default&quot;:30,&quot;min&quot;:10,&quot;max&quot;:300,&quot;step&quot;:5,&quot;unit&quot;:&quot;s&quot;,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Requests&quot;},&quot;safeAdult&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;your teacher&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Requests&quot;},&quot;safePlace&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;the quiet corner&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Requests&quot;},&quot;requirePin&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Safety&quot;},&quot;caregiverPin&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;1234&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Safety&quot;},&quot;countdowns&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Sensory&quot;},&quot;showJourney&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Home&quot;}}">
+const KEY = 'kindly-profile';
+const clean = (s) => String(s == null ? '' : s).replace(/\s+/g, ' ').trim();
+const initialOf = (s) => { const t = clean(s); if (!t) return ''; const c = Array.from(t)[0]; return c.toLocaleUpperCase(); };
+const poss = (n) => n + '\u2019s';
+const SUPPORTS = ['Extra processing time', 'Quiet spaces', 'Deep pressure', 'Words', 'Pictures'];
+const SITUATIONS = ['Doctor visit', 'School morning', 'New place', 'Bedtime', 'Something else'];
+const DIFFICULTIES = ['I know it well', 'A little new', 'Very new'];
+const FORMATS = [
+  { label: 'Short story', detail: 'A few simple steps' },
+  { label: 'Visual schedule', detail: 'See what comes next' },
+  { label: 'Practice together', detail: 'Try it side by side' },
+];
+const RKEY = 'kindly-request';
+const REQUEST_TYPES = [
+  { id: 'help', label: 'Help', detail: 'Something is tricky', urgency: 'urgent', icon: '#i-help', color: 'coral' },
+  { id: 'pain', label: 'It hurts', detail: 'I have pain', urgency: 'urgent', icon: '#i-hurt', color: 'coral' },
+  { id: 'breathing', label: 'Hard to breathe', detail: 'Breathing is difficult', urgency: 'urgent', icon: '#i-breath', color: 'coral' },
+  { id: 'unsafe', label: 'I feel unsafe', detail: 'Something is scary', urgency: 'urgent', icon: '#i-shield', color: 'coral' },
+  { id: 'drink', label: 'Drink', detail: 'I am thirsty', urgency: 'normal', icon: '#i-droplet', color: 'blue' },
+  { id: 'break', label: 'Break', detail: 'I need quiet', urgency: 'normal', icon: '#i-pause', color: 'purple' },
+  { id: 'bathroom', label: 'Bathroom', detail: 'I need to go', urgency: 'normal', icon: '#i-bathroom', color: 'yellow' },
+  { id: 'other', label: 'Something else', detail: 'I will show you', urgency: 'normal', icon: '#i-more', color: 'blue' },
+];
+const TRANSITIONS = {
+  reviewing: ['sending', 'cancelled'],
+  sending: ['delivered', 'failed', 'cancelled'],
+  retrying: ['delivered', 'failed', 'cancelled'],
+  failed: ['retrying', 'reviewing', 'cancelled', 'resolved'],
+  delivered: ['acknowledged', 'waiting', 'cancelled', 'resolved'],
+  waiting: ['escalated', 'unavailable', 'acknowledged', 'cancelled', 'resolved'],
+  escalated: ['acknowledged', 'unavailable', 'cancelled', 'resolved'],
+  unavailable: ['retrying', 'acknowledged', 'cancelled', 'resolved'],
+  acknowledged: ['acknowledged', 'escalated', 'resolved', 'cancelled'],
+  resolved: [], cancelled: [],
+};
+const STATUS_META = {
+  reviewing: { text: 'Not sent yet', icon: '#i-help', tone: '' },
+  sending: { text: 'Sending', icon: '#i-loader', tone: 'sending' },
+  retrying: { text: 'Trying again', icon: '#i-refresh', tone: 'sending' },
+  delivered: { text: 'Delivered', icon: '#i-check', tone: 'delivered' },
+  waiting: { text: 'No answer yet', icon: '#i-clock-3', tone: 'waiting' },
+  escalated: { text: 'Asked another caregiver', icon: '#i-users', tone: 'waiting' },
+  unavailable: { text: 'No one available', icon: '#i-alert', tone: 'failed' },
+  failed: { text: 'Not delivered', icon: '#i-alert', tone: 'failed' },
+  acknowledged: { text: 'Answered', icon: '#i-check', tone: 'ack' },
+  resolved: { text: 'Finished', icon: '#i-check', tone: 'done' },
+  cancelled: { text: 'Cancelled', icon: '#i-x-circle', tone: 'done' },
+};
+const OPEN_STATES = ['reviewing', 'sending', 'retrying', 'failed', 'delivered', 'waiting', 'escalated', 'unavailable', 'acknowledged'];
+const LIVE_STATES = ['sending', 'retrying', 'failed', 'delivered', 'waiting', 'escalated', 'unavailable', 'acknowledged'];
+const fmtTime = (ts) => (ts ? new Date(ts).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }) : '');
+const fmtClock = (ms) => {
+  const total = Math.max(0, Math.ceil(ms / 1000));
+  return Math.floor(total / 60) + ':' + String(total % 60).padStart(2, '0');
+};
+
+class Component extends DCLogic {
+  state = {
+    screen: 'app', caregiverName: '', childName: '', supports: [],
+    obStep: 0, cgDraft: '', chDraft: '', cgErr: '', chErr: '',
+    active: 'Home', childScreen: 'home',
+    situation: 'Doctor visit', situationOther: '', format: 'Short story', difficulty: 'A little new',
+    generated: false, pending: false, coming: false, notifOpen: false,
+    authMode: 'signup', authEmail: '', authPassword: '',
+    otherOn: false, otherText: '',
+    trustedName: '', trDraft: '', pinCode: '', pinDraft: '', pinCodeErr: '',
+    req: null, pinPrompt: false, pinEntry: '', pinError: false, confirmResolve: false,
+  };
+
+  componentDidMount() {
+    let p = {};
+    try { p = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { p = {}; }
+    const caregiverName = clean(p.caregiverName);
+    const childName = clean(p.childName != null ? p.childName : p.name);
+    const supports = Array.isArray(p.supports) ? p.supports : (Array.isArray(p.selected) ? p.selected : []);
+    const start = this.props.startScreen || 'auto';
+    let signedIn = false;
+    try { signedIn = localStorage.getItem('kindly-auth') === 'true'; } catch (e) {}
+    let screen = !signedIn ? 'auth' : ((caregiverName && childName) ? 'app' : 'onboarding');
+    if (start !== 'auto') screen = start;
+    let req = null;
+    try { req = JSON.parse(localStorage.getItem(RKEY) || 'null'); } catch (e) { req = null; }
+    if (req && (req.status === 'sending' || req.status === 'retrying')) {
+      req = Object.assign({}, req, { status: 'failed', reason: 'interrupted' });
+      this.saveReq(req);
+    }
+    this.setState({
+      caregiverName, childName, supports,
+      otherText: clean(p.otherSupport), otherOn: !!clean(p.otherSupport),
+      trustedName: clean(p.trustedName), trDraft: clean(p.trustedName),
+      pinCode: clean(p.pinCode), pinDraft: clean(p.pinCode),
+      cgDraft: caregiverName, chDraft: childName,
+      screen, req,
+    });
+    this.timer = setInterval(this.tick, 1000);
+  }
+
+  persist(next) {
+    const cg = next.caregiverName !== undefined ? next.caregiverName : this.state.caregiverName;
+    const ch = next.childName !== undefined ? next.childName : this.state.childName;
+    const sup = next.supports !== undefined ? next.supports : this.state.supports;
+    const other = next.otherText !== undefined ? next.otherText : this.state.otherText;
+    const tr = next.trustedName !== undefined ? next.trustedName : this.state.trustedName;
+    const pin = next.pinCode !== undefined ? next.pinCode : this.state.pinCode;
+    try { localStorage.setItem(KEY, JSON.stringify({ caregiverName: cg, childName: ch, supports: sup, otherSupport: other, trustedName: tr, pinCode: pin })); } catch (e) {}
+  }
+
+  obNext = () => {
+    const { obStep } = this.state;
+    if (obStep === 0) {
+      const cg = clean(this.state.cgDraft);
+      const ch = clean(this.state.chDraft);
+      const pin = clean(this.state.pinDraft).replace(/\D/g, '');
+      const cgErr = cg ? '' : 'Please enter a name for yourself \u2014 spaces alone won\u2019t work.';
+      const chErr = ch ? '' : 'Please enter your child\u2019s name \u2014 spaces alone won\u2019t work.';
+      const pinErr = pin.length === 4 ? '' : 'Please choose a code of exactly 4 digits.';
+      if (cgErr || chErr || pinErr) { this.setState({ cgErr, chErr, pinCodeErr: pinErr }); return; }
+      const tr = clean(this.state.trDraft);
+      this.setState({ caregiverName: cg, childName: ch, cgDraft: cg, chDraft: ch, trustedName: tr, trDraft: tr, pinCode: pin, pinDraft: pin, cgErr: '', chErr: '', pinCodeErr: '', obStep: 1 });
+      this.persist({ caregiverName: cg, childName: ch, trustedName: tr, pinCode: pin });
+      return;
+    }
+    this.persist({});
+    this.setState({ obStep: 2 });
+  };
+
+  cfg() {
+    const p = this.props || {};
+    return {
+      escalateAfter: Math.max(5, Number(p.escalateAfterSec == null ? 30 : p.escalateAfterSec)) * 1000,
+      trusted: clean(this.state.trustedName) || clean(p.trustedCaregiver == null ? '' : p.trustedCaregiver),
+      safeAdult: clean(p.safeAdult == null ? 'your teacher' : p.safeAdult),
+      safePlace: clean(p.safePlace == null ? 'the quiet corner' : p.safePlace),
+      offline: p.connection === 'offline',
+      countdowns: p.countdowns !== false,
+      pin: clean(this.state.pinCode) || clean(p.caregiverPin == null ? '1234' : p.caregiverPin),
+      requirePin: p.requirePin !== false,
+    };
+  }
+
+  saveReq(req) {
+    try { if (req) localStorage.setItem(RKEY, JSON.stringify(req)); else localStorage.removeItem(RKEY); } catch (e) {}
+  }
+
+  setReq(req, extra) { this.saveReq(req); this.setState(Object.assign({ req }, extra || {})); }
+
+  go(to, patch) {
+    const req = this.state.req;
+    if (!req) return false;
+    const allowed = TRANSITIONS[req.status] || [];
+    if (allowed.indexOf(to) === -1) return false;
+    this.setReq(Object.assign({}, req, patch || {}, { status: to }));
+    return true;
+  }
+
+  send = () => {
+    const req = this.state.req;
+    if (!req || this.sendTimer) return;
+    if (req.status === 'sending' || req.status === 'retrying') return;
+    const to = req.status === 'reviewing' ? 'sending' : 'retrying';
+    if (!this.go(to, { attempts: (req.attempts || 0) + 1, sendStartedAt: Date.now(), reason: '' })) return;
+    this.sendTimer = setTimeout(() => {
+      this.sendTimer = null;
+      const cur = this.state.req;
+      if (!cur || (cur.status !== 'sending' && cur.status !== 'retrying')) return;
+      if (this.cfg().offline) { this.go('failed', { reason: 'offline' }); return; }
+      this.go('delivered', { deliveredAt: Date.now(), reason: '' });
+    }, 1700);
+  };
+
+  tick = () => {
+    const req = this.state.req;
+    if (!req) return;
+    const c = this.cfg();
+    const t = Date.now();
+    if (req.status === 'delivered' && t - (req.deliveredAt || t) > c.escalateAfter) { this.go('waiting', { waitingSince: t }); return; }
+    if (req.status === 'waiting' && t - (req.waitingSince || t) > 3000) {
+      if (c.trusted && !(req.escalations || []).length) {
+        this.go('escalated', { assignedTo: c.trusted, escalatedAt: t, escalations: (req.escalations || []).concat([{ to: c.trusted, at: t, reason: 'No answer in time' }]) });
+      } else {
+        this.go('unavailable', { unavailableAt: t });
+      }
+      return;
+    }
+    if (req.status === 'escalated' && t - (req.escalatedAt || t) > c.escalateAfter) { this.go('unavailable', { unavailableAt: t }); return; }
+    if (LIVE_STATES.indexOf(req.status) > -1) this.forceUpdate();
+  };
+
+  pickType = (type) => () => {
+    const cur = this.state.req;
+    if (cur && LIVE_STATES.indexOf(cur.status) > -1) { this.setState({ childScreen: 'request' }); return; }
+    const c = this.cfg();
+    this.setReq({
+      id: 'REQ-' + Date.now().toString(36).toUpperCase(),
+      typeId: type.id, label: type.label, detail: type.detail, urgency: type.urgency, icon: type.icon,
+      child: this.state.childName, recipient: this.state.caregiverName, assignedTo: this.state.caregiverName,
+      status: 'reviewing', createdAt: Date.now(), attempts: 0, escalations: [], response: null,
+      offlinePlan: { adult: c.safeAdult, place: c.safePlace },
+    }, { childScreen: 'request' });
+  };
+
+  respond = (kind, minutes) => () => {
+    const req = this.state.req;
+    if (!req) return;
+    const c = this.cfg();
+    const cg = this.state.caregiverName;
+    const t = Date.now();
+    if (kind === 'delay' && req.urgency === 'urgent') return;
+    const response = { kind, by: kind === 'other_caregiver' ? (c.trusted || 'Another caregiver') : (cg || 'Your caregiver'), at: t };
+    if (kind === 'delay') { response.minutes = minutes || 5; response.dueAt = t + (minutes || 5) * 60000; }
+    const patch = { response: response, acknowledgedAt: req.acknowledgedAt || t };
+    if (kind === 'other_caregiver') {
+      patch.assignedTo = c.trusted || 'Another caregiver';
+      patch.escalations = (req.escalations || []).concat([{ to: patch.assignedTo, at: t, reason: 'Reassigned by ' + (cg || 'caregiver') }]);
+    }
+    if (!this.go('acknowledged', patch)) this.setReq(Object.assign({}, req, patch, { status: 'acknowledged' }));
+  };
+
+  escalateNow = () => {
+    const req = this.state.req;
+    if (!req) return;
+    const c = this.cfg();
+    const t = Date.now();
+    const to = c.trusted || 'Another caregiver';
+    this.go('escalated', { assignedTo: to, escalatedAt: t, response: null, escalations: (req.escalations || []).concat([{ to: to, at: t, reason: 'Escalated by ' + (this.state.caregiverName || 'caregiver') }]) });
+  };
+
+  componentWillUnmount() {
+    if (this.timer) clearInterval(this.timer);
+    if (this.sendTimer) clearTimeout(this.sendTimer);
+  }
+
+  renderVals() {
+    const s = this.state;
+    const cg = s.caregiverName;
+    const ch = s.childName;
+    const childLabel = ch || 'your child';
+    const childCap = ch || 'Your child';
+    const upper = ch ? ch.toLocaleUpperCase() : '';
+    const nav = (label) => (s.active === label ? 'nav-item active' : 'nav-item');
+    const setActive = (label) => () => this.setState({ active: label, notifOpen: false });
+
+    const c = this.cfg();
+    const req = s.req;
+    const st = req ? req.status : null;
+    const meta = req ? (STATUS_META[st] || STATUS_META.reviewing) : null;
+    const cgOr = cg || 'your caregiver';
+    const cgCap = cg || 'Your caregiver';
+    const trusted = c.trusted || 'another trusted caregiver';
+    const isLive = !!req && LIVE_STATES.indexOf(st) > -1;
+    const isOpen = !!req && OPEN_STATES.indexOf(st) > -1;
+    const resp = req && req.response ? req.response : null;
+    const urgent = !!req && req.urgency === 'urgent';
+    const plan = (req && req.offlinePlan) || { adult: c.safeAdult, place: c.safePlace };
+    const offlineSteps = [
+      { icon: '#i-users', text: 'Go to ' + plan.adult + '.' },
+      { icon: '#i-pin', text: 'Or go to ' + plan.place + '.' },
+      { icon: '#i-shield', text: 'If you are not safe, tell any grown-up near you.' },
+    ];
+    let statusText = meta ? meta.text : '';
+    if (st === 'failed' && req.reason === 'offline') statusText = 'Offline \u2014 not sent';
+    if (st === 'failed' && req.reason === 'interrupted') statusText = 'Delivery not confirmed';
+
+    let heading = '', body = '', heroTone = '', lineTone = '', spin = '', showTimer = false;
+    if (st === 'reviewing') {
+      heading = req.label + '?';
+      body = 'This says: \u201C' + req.detail + '\u201D. Send it to ' + cgOr + ', or pick something else.';
+    } else if (st === 'sending' || st === 'retrying') {
+      heading = st === 'sending' ? 'Sending\u2026' : 'Trying again\u2026';
+      body = 'Nothing has arrived yet. Please wait a moment.';
+      spin = 'req-spin';
+    } else if (st === 'delivered') {
+      heading = 'Request delivered.';
+      body = 'Your request arrived on ' + (cg ? cg + '\u2019s' : 'your caregiver\u2019s') + ' phone. ' + cgCap + ' has not opened it yet.';
+      heroTone = ' good';
+    } else if (st === 'waiting') {
+      heading = 'No answer yet.';
+      body = 'We are asking another grown-up to help you now.';
+    } else if (st === 'escalated') {
+      heading = trusted + ' has been asked.';
+      body = cgCap + ' did not answer, so ' + trusted + ' was asked to help you.';
+    } else if (st === 'unavailable') {
+      heading = 'No one has answered.';
+      body = 'Do not wait here. Do one of these things now.';
+      heroTone = ' bad';
+    } else if (st === 'failed') {
+      heading = req.reason === 'offline' ? 'Not sent. You are offline.' : (req.reason === 'interrupted' ? 'We could not check it was sent.' : 'Not delivered.');
+      body = req.reason === 'interrupted'
+        ? 'Your request may not have arrived. ' + cgCap + ' may not have seen it. Try again.'
+        : 'Your request was not delivered. ' + cgCap + ' has not seen it.';
+      heroTone = ' bad';
+    } else if (st === 'acknowledged') {
+      const kind = resp ? resp.kind : 'seen';
+      heroTone = ' good';
+      if (kind === 'coming_now') { heading = (resp.by || cgCap) + ' is coming now.'; body = 'You are not alone. Take a slow breath while you wait.'; }
+      else if (kind === 'delay') { heading = (resp.by || cgCap) + ' will come in ' + resp.minutes + ' minutes.'; body = 'You can wait here. The bar shows how long is left.'; showTimer = c.countdowns; }
+      else if (kind === 'other_caregiver') { heading = (resp.by || trusted) + ' is coming to help.'; body = cgCap + ' could not come, so ' + (resp.by || trusted) + ' is on the way.'; }
+      else if (kind === 'safe_place') { heading = 'Go to ' + plan.place + '.'; body = (cg || 'Your caregiver') + ' will meet you there. Go now.'; }
+      else { heading = cgCap + ' has seen your request.'; body = 'Wait here. ' + cgCap + ' will tell you what happens next.'; }
+    } else if (st === 'resolved') {
+      heading = 'All done.';
+      body = 'Thank you for asking for help.';
+      heroTone = ' good';
+    } else if (st === 'cancelled') {
+      heading = 'Request cancelled.';
+      body = req.deliveredAt ? cgCap + ' has been told you changed your mind.' : 'Nothing was sent.';
+    }
+    if (heroTone === ' bad' || st === 'unavailable') lineTone = ' urgent';
+    if (heroTone === ' good') lineTone = ' good';
+
+    const timerLeft = (resp && resp.dueAt) ? resp.dueAt - Date.now() : 0;
+    const timerTotal = (resp && resp.minutes) ? resp.minutes * 60000 : 1;
+    const timerPct = Math.max(0, Math.min(100, Math.round((timerLeft / timerTotal) * 100)));
+
+    const backToDay = () => this.setState({ childScreen: 'home' });
+    const closeAndHome = () => this.setReq(null, { childScreen: 'home' });
+    const cancelReq = () => { if (this.sendTimer) { clearTimeout(this.sendTimer); this.sendTimer = null; } this.go('cancelled', { cancelledAt: Date.now() }); };
+    const A = (label, icon, act, kind, disabled) => ({ label: label, icon: icon, act: act, cls: 'button big ' + kind, disabled: !!disabled });
+
+    let childActions = [];
+    if (st === 'reviewing') {
+      childActions = [
+        A('Send request', '#i-send', this.send, 'coral'),
+        A('Change request', '#i-arrow-left', () => this.setReq(null, { childScreen: 'help' }), 'ghost'),
+      ];
+    } else if (st === 'sending' || st === 'retrying') {
+      childActions = [A('I changed my mind', '#i-x-circle', cancelReq, 'ghost')];
+    } else if (st === 'delivered' || st === 'waiting' || st === 'escalated') {
+      childActions = [
+        A('I changed my mind', '#i-x-circle', cancelReq, 'ghost'),
+        A('Back to my day', '#i-arrow-left', backToDay, 'ghost'),
+      ];
+    } else if (st === 'acknowledged') {
+      childActions = [
+        A('Thank you, all done', '#i-check', () => this.go('resolved', { resolvedAt: Date.now() }), 'coral'),
+        A('I do not need help now', '#i-x-circle', cancelReq, 'ghost'),
+        A('Back to my day', '#i-arrow-left', backToDay, 'ghost'),
+      ];
+    } else if (st === 'failed' || st === 'unavailable') {
+      childActions = [
+        A('Try again', '#i-refresh', this.send, 'coral', !!this.sendTimer),
+        A('Change request', '#i-arrow-left', () => this.setReq(null, { childScreen: 'help' }), 'ghost'),
+        A('Find a grown-up now', '#i-shield', () => this.setState({ childScreen: 'offline' }), 'danger'),
+      ];
+    } else if (st === 'resolved' || st === 'cancelled') {
+      childActions = [A('Back to my day', '#i-arrow-right', closeAndHome, 'coral')];
+    }
+
+    const lifeIndex = { reviewing: 0, sending: 1, retrying: 1, failed: 1, delivered: 2, waiting: 2, escalated: 2, unavailable: 2, acknowledged: 3, resolved: 4, cancelled: 4 };
+    const lifeNow = st ? lifeIndex[st] : -1;
+    const stopped = st === 'failed' || st === 'unavailable' || st === 'cancelled';
+    const lifecycle = ['Review', 'Sending', 'Delivered', 'Acknowledged', 'Resolved'].map((label, i) => ({
+      label: label,
+      cls: i < lifeNow ? 'done' : (i === lifeNow ? (stopped ? 'stop' : 'now') : ''),
+    }));
+
+    const caregiverActions = [];
+    if (req && isLive) {
+      const owned = !req.assignedTo || req.assignedTo === cg || !cg;
+      if (!owned) {
+        caregiverActions.push({
+          label: 'I will take this back', icon: '#i-arrow-left', cls: 'button coral', disabled: false,
+          act: () => { const t = Date.now(); this.setReq(Object.assign({}, req, { assignedTo: cg, escalations: (req.escalations || []).concat([{ to: cg, at: t, reason: 'Taken back by ' + cg }]) })); },
+        });
+      }
+      if (owned) {
+        if (st !== 'acknowledged' || !resp || resp.kind === 'seen') caregiverActions.push({ label: 'I have seen this', icon: '#i-check', act: this.respond('seen'), cls: 'button secondary', disabled: false });
+        caregiverActions.push({ label: 'I\u2019m coming now', icon: '#i-arrow-right', act: this.respond('coming_now'), cls: 'button coral', disabled: false });
+        if (!urgent) caregiverActions.push({ label: 'In 5 minutes', icon: '#i-clock-3', act: this.respond('delay', 5), cls: 'button yellow', disabled: false });
+        if (urgent) caregiverActions.push({ label: 'Go to your safe place', icon: '#i-pin', act: this.respond('safe_place'), cls: 'button yellow', disabled: false });
+        if (c.trusted) caregiverActions.push({ label: c.trusted + ' is coming', icon: '#i-users', act: this.respond('other_caregiver'), cls: 'button secondary', disabled: false });
+        if (c.trusted && st !== 'escalated') caregiverActions.push({ label: 'Escalate to ' + c.trusted, icon: '#i-users', act: this.escalateNow, cls: 'button secondary', disabled: false });
+      }
+      caregiverActions.push({
+        label: 'Mark resolved', icon: '#i-check', cls: 'button secondary', disabled: false,
+        act: () => { if (urgent) this.setState({ confirmResolve: true }); else this.go('resolved', { resolvedAt: Date.now() }); },
+      });
+    }
+
+    return {
+      isAuth: s.screen === 'auth',
+      authMode: s.authMode,
+      authHeading: s.authMode === 'signup' ? 'Make more good days.' : 'Welcome back.',
+      authCopy: s.authMode === 'signup' ? 'A private space to prepare, communicate, and connect with your child.' : 'Your family space is ready when you are.',
+      authCta: s.authMode === 'signup' ? 'Create my space' : 'Sign in',
+      authSwitch: s.authMode === 'signup' ? 'Already have an account? Sign in' : 'New here? Create an account',
+      toggleAuthMode: () => this.setState({ authMode: s.authMode === 'signup' ? 'login' : 'signup' }),
+      authEmail: s.authEmail, authPassword: s.authPassword,
+      onAuthEmail: (e) => this.setState({ authEmail: e.target.value }),
+      onAuthPassword: (e) => this.setState({ authPassword: e.target.value }),
+      authSubmit: (e) => {
+        e.preventDefault();
+        try { localStorage.setItem('kindly-auth', 'true'); } catch (err) {}
+        const ready = !!(cg && ch);
+        this.setState({ screen: s.authMode === 'signup' || !ready ? 'onboarding' : 'app', obStep: 0 });
+      },
+      isOnboarding: s.screen === 'onboarding',
+      isChild: s.screen === 'child',
+      isApp: s.screen === 'app',
+
+      // onboarding
+      obStepLabel: 'Step ' + (s.obStep + 1) + ' of 3',
+      obStep0: s.obStep === 0, obStep1: s.obStep === 1, obStep2: s.obStep === 2,
+      obCls0: s.obStep === 0 ? 'onboarding-step current' : 'onboarding-step done',
+      obCls1: s.obStep === 1 ? 'onboarding-step current' : (s.obStep > 1 ? 'onboarding-step done' : 'onboarding-step'),
+      obCls2: s.obStep === 2 ? 'onboarding-step current' : 'onboarding-step',
+      obDone0: s.obStep > 0, obTodo0: s.obStep === 0,
+      obDone1: s.obStep > 1, obTodo1: s.obStep <= 1,
+      cgDraft: s.cgDraft, chDraft: s.chDraft,
+      onCgInput: (e) => this.setState({ cgDraft: e.target.value, cgErr: '' }),
+      onChInput: (e) => this.setState({ chDraft: e.target.value, chErr: '' }),
+      trDraft: s.trDraft,
+      onTrInput: (e) => this.setState({ trDraft: e.target.value }),
+      pinDraft: s.pinDraft,
+      onPinInput: (e) => this.setState({ pinDraft: e.target.value.replace(/\D/g, '').slice(0, 4), pinCodeErr: '' }),
+      pinCodeErr: s.pinCodeErr, pinCodeBad: !!s.pinCodeErr, pinCodeOk: !s.pinCodeErr,
+      pinInvalid: s.pinCodeErr ? 'true' : 'false',
+      cgErr: s.cgErr, chErr: s.chErr,
+      cgBad: !!s.cgErr, cgOk: !s.cgErr, chBad: !!s.chErr, chOk: !s.chErr,
+      cgInvalid: s.cgErr ? 'true' : 'false', chInvalid: s.chErr ? 'true' : 'false',
+      supportList: SUPPORTS.map((label) => {
+        const on = s.supports.indexOf(label) > -1;
+        return {
+          label, on, pressed: on ? 'true' : 'false',
+          cls: on ? 'onboarding-option selected' : 'onboarding-option',
+          toggle: () => {
+            const next = on ? s.supports.filter((x) => x !== label) : s.supports.concat([label]);
+            this.setState({ supports: next });
+            this.persist({ supports: next });
+          },
+        };
+      }),
+      otherOn: s.otherOn, otherText: s.otherText,
+      otherPressed: s.otherOn ? 'true' : 'false',
+      otherCls: s.otherOn ? 'onboarding-option selected' : 'onboarding-option',
+      toggleOther: () => {
+        const on = !s.otherOn;
+        this.setState({ otherOn: on, otherText: on ? s.otherText : '' });
+        if (!on) this.persist({ otherText: '' });
+      },
+      onOtherInput: (e) => { this.setState({ otherText: e.target.value }); this.persist({ otherText: clean(e.target.value) }); },
+      completeName: cg || 'friend',
+      obShowActions: s.obStep < 2,
+      obBackDisabled: s.obStep === 0,
+      obBack: () => this.setState({ obStep: Math.max(0, s.obStep - 1) }),
+      obNext: this.obNext,
+      obNextLabel: s.obStep === 0 ? 'Continue' : 'Finish setup',
+      goToApp: () => this.setState({ screen: 'app', active: 'Home' }),
+
+      // shared identity
+      caregiverInitial: initialOf(cg),
+      childInitial: initialOf(ch),
+      childLabel, childCap,
+      spaceTitle: ch ? poss(ch) + ' space' : 'Your space',
+      caregiverSubtitle: cg ? cg + ' \u00B7 Caregiver' : 'Caregiver view',
+      caregiverAvatarLabel: cg ? 'Open profile \u2014 signed in as ' + cg : 'Open profile',
+      childAvatarLabel: ch ? ch : 'Child',
+      headerTitle: s.active === 'Home' ? ('Good morning' + (cg ? ', ' + cg : '')) : s.active,
+
+      // nav
+      navHome: nav('Home'), navStories: nav('Stories'), navRequests: nav('Requests'),
+      navRoutines: nav('Routines'), navProfile: nav('Profile'), navSettings: nav('Settings'),
+      goHome: setActive('Home'), goStories: setActive('Stories'), goRequests: setActive('Requests'),
+      goRoutines: setActive('Routines'), goProfile: setActive('Profile'), goSettings: setActive('Settings'),
+      isHome: s.active === 'Home', isStories: s.active === 'Stories', isRequests: s.active === 'Requests',
+      isRoutines: s.active === 'Routines', isProfile: s.active === 'Profile', isSettings: s.active === 'Settings',
+
+      // topbar
+      notifOpen: s.notifOpen,
+      toggleNotif: () => this.setState({ notifOpen: !s.notifOpen }),
+      closeNotif: () => this.setState({ notifOpen: false }),
+      notifText: isLive ? childCap + ' asked for help: ' + req.label + ' \u00B7 ' + statusText + '.' : 'You are all caught up.',
+      pending: isLive, noPending: !isLive,
+      showJourney: this.props.showJourney !== false,
+
+      // request lifecycle \u2014 shared
+      hasActiveRequest: isLive,
+      hasRequestRecord: !!req,
+      noRequestRecord: !req,
+      isClosedRequest: !!req && !isOpen,
+      activeIcon: req ? req.icon : '#i-message-circle',
+      statusText: statusText,
+      statusIcon: meta ? meta.icon : '#i-message-circle',
+      statusLineCls: 'status-line' + lineTone,
+      bannerStatusCls: 'status ' + (meta ? meta.tone || 'quiet' : 'quiet'),
+      inboxStatusCls: 'status ' + (meta ? meta.tone || 'quiet' : 'quiet'),
+      bannerTitle: req ? childCap + ' asked for: ' + req.label : '',
+      bannerDetail: req ? (urgent ? 'Urgent \u00B7 ' : 'Can wait \u00B7 ') + 'Sent ' + fmtTime(req.sendStartedAt || req.createdAt) + ' \u00B7 ' + (req.assignedTo && req.assignedTo !== cg ? 'With ' + req.assignedTo : 'With you') : '',
+      lifecycle: lifecycle,
+      offlineSteps: offlineSteps,
+
+      // home
+      openChildMode: () => this.setState({ screen: 'child', childScreen: isLive ? 'request' : 'home', notifOpen: false, pinPrompt: false, pinEntry: '', pinError: false }),
+      generated: s.generated, notGenerated: !s.generated,
+      makeStory: () => this.setState({ generated: true }),
+      closePreview: () => this.setState({ generated: false }),
+      storyEyebrow: ch ? poss(upper) + ' STORY' : 'YOUR STORY',
+      situationChips: SITUATIONS.map((label) => ({ label, cls: s.situation === label ? 'choice selected' : 'choice', pick: () => this.setState({ situation: label }) })),
+      situationOtherOpen: s.situation === 'Something else',
+      storyTitle: s.situation === 'Something else' ? (clean(s.situationOther) || 'Visiting a new place') : s.situation,
+      situationOther: s.situationOther,
+      onSituationOther: (e) => this.setState({ situationOther: e.target.value }),
+      difficultyChips: DIFFICULTIES.map((label) => ({ label, cls: s.difficulty === label ? 'choice selected' : 'choice', pick: () => this.setState({ difficulty: label }) })),
+      formatChips: FORMATS.map((f) => ({ label: f.label, detail: f.detail, cls: s.format === f.label ? 'format selected' : 'format', pick: () => this.setState({ format: f.label }) })),
+      recentTitle: req ? req.label : 'No new requests',
+      recentDetail: req ? (urgent ? 'Urgent' : 'Can wait') + ' \u00B7 ' + statusText + ' \u00B7 ' + fmtTime(req.sendStartedAt || req.createdAt) : 'When ' + childLabel + ' asks for help, it will show here.',
+      recentStatus: req ? statusText : 'All quiet',
+      recentStatusCls: req ? 'status ' + (meta.tone || 'quiet') : 'status quiet',
+
+      // stories
+      libraryEyebrow: ch ? poss(upper) + ' LIBRARY' : 'YOUR LIBRARY',
+      featuredStory: s.generated ? 'Visiting a new place' : 'A trip to the doctor',
+
+      // requests
+      requestsDetail: 'A calm place to notice what ' + childLabel + ' is communicating.',
+      inboxTitle: req ? childCap + (urgent ? ' needs help now' : ' asked for something') : childCap + ' needs help',
+      inboxRequestLabel: req ? req.label : '',
+      inboxDetail: req ? '\u201C' + req.detail + '\u201D \u00B7 ' + (req.deliveredAt ? 'Delivered ' + fmtTime(req.deliveredAt) : 'Not delivered yet') : '',
+      requestMeta: req ? [
+        { label: 'CHILD', value: childCap },
+        { label: 'URGENCY', value: urgent ? 'Urgent' : 'Can wait' },
+        { label: 'SENT', value: fmtTime(req.sendStartedAt || req.createdAt) || 'Not sent' },
+        { label: 'DELIVERED', value: req.deliveredAt ? fmtTime(req.deliveredAt) : 'Not delivered' },
+        { label: 'ACKNOWLEDGED', value: req.acknowledgedAt ? fmtTime(req.acknowledgedAt) : 'Not yet' },
+        { label: 'ASSIGNED TO', value: req.assignedTo || (cg || 'You') },
+        { label: 'RESPONSE', value: resp ? (resp.kind === 'delay' ? 'In ' + resp.minutes + ' minutes' : resp.kind === 'coming_now' ? 'Coming now' : resp.kind === 'other_caregiver' ? resp.by + ' is coming' : resp.kind === 'safe_place' ? 'Go to safe place' : 'Seen') : 'None yet' },
+        { label: 'REQUEST ID', value: req.id },
+      ] : [],
+      hasEscalations: !!(req && (req.escalations || []).length),
+      escalationLog: req ? (req.escalations || []).map((e) => e.reason + ' \u2014 passed to ' + e.to + ' at ' + fmtTime(e.at)) : [],
+      handledElsewhere: !!(req && req.assignedTo && cg && req.assignedTo !== cg && isLive),
+      handledElsewhereNote: req && req.assignedTo ? 'This request is assigned to ' + req.assignedTo + '. Only ' + req.assignedTo + ' can answer it, so ' + childLabel + ' does not get two different answers. Take it back if you can help now.' : '',
+      showCaregiverActions: caregiverActions.length > 0 && !s.confirmResolve,
+      caregiverActions: caregiverActions,
+      confirmResolve: s.confirmResolve,
+      confirmResolveText: req ? 'This is an urgent request. Is ' + childLabel + ' safe and no longer waiting?' : '',
+      doResolve: () => { this.go('resolved', { resolvedAt: Date.now() }); this.setState({ confirmResolve: false }); },
+      cancelResolve: () => this.setState({ confirmResolve: false }),
+      clearRequest: () => this.setReq(null),
+      blankDetail: 'New requests from ' + childLabel + ' will appear here.',
+
+      // profile
+      profileEyebrow: ch ? poss(upper) + ' PROFILE' : 'CHILD PROFILE',
+      childHeading: childCap,
+      communicationTitle: ch ? poss(ch) + ' ways' : 'Ways to communicate',
+      sensoryTags: (function () {
+        const list = s.supports.concat(clean(s.otherText) ? [clean(s.otherText)] : []);
+        return list.length ? list : ['Quiet spaces', 'Extra processing time', 'Deep pressure'];
+      })(),
+      caregiverHeading: cg || 'Caregiver name not set',
+      caregiverRoleLine: cg ? 'Caregiver \u00B7 ' + childLabel + ' sees this name' : 'Add your name so ' + childLabel + ' knows who is helping.',
+      editCaregiver: () => this.setState({ screen: 'onboarding', obStep: 0, cgDraft: cg, chDraft: ch, trDraft: s.trustedName, pinDraft: s.pinCode, cgErr: '', chErr: '', pinCodeErr: '' }),
+      signOutLine: cg ? 'Sign ' + cg + ' out of this space. Your names stay saved.' : 'Sign out of this space. Your names stay saved.',
+      signOut: () => {
+        try { localStorage.removeItem('kindly-auth'); } catch (e) {}
+        this.setState({ screen: 'auth', authMode: 'login', authEmail: '', authPassword: '', notifOpen: false, active: 'Home' });
+      },
+      settingsNamesLine: (cg ? cg : 'No caregiver name') + ' \u00B7 ' + (ch ? ch : 'No child name') + ' \u00B7 ' + (c.trusted ? 'Backup: ' + c.trusted : 'No backup caregiver'),
+      resetSpace: () => {
+        try { localStorage.removeItem(KEY); localStorage.removeItem('kindly-auth'); localStorage.removeItem(RKEY); } catch (e) {}
+        this.setState({ req: null });
+        this.setState({ caregiverName: '', childName: '', supports: [], trustedName: '', trDraft: '', pinCode: '', pinDraft: '', pinCodeErr: '', cgDraft: '', chDraft: '', cgErr: '', chErr: '', obStep: 0, screen: 'auth', authMode: 'login', authEmail: '', authPassword: '', pending: false, coming: false, generated: false, active: 'Home' });
+      },
+
+      // child mode
+      childHome: s.childScreen === 'home', childHelp: s.childScreen === 'help',
+      childRequest: s.childScreen === 'request', childOffline: s.childScreen === 'offline',
+      childHiName: ch || 'there',
+      goChildHelp: () => this.setState({ childScreen: 'help' }),
+      goChildHome: () => this.setState({ childScreen: 'home' }),
+      goOfflineHelp: () => this.setState({ childScreen: 'offline', pinPrompt: false, pinEntry: '', pinError: false }),
+      openActiveRequest: () => this.setState({ childScreen: 'request' }),
+      activeStripTitle: req ? 'Your request: ' + req.label : '',
+      activeStripStatus: statusText,
+      urgentTypes: REQUEST_TYPES.filter((t) => t.urgency === 'urgent').map((t) => ({
+        label: t.label, detail: t.detail, icon: t.icon, cls: 'help-card ' + t.color,
+        aria: t.label + '. ' + t.detail + '. Urgent request.', pick: this.pickType(t),
+      })),
+      calmTypes: REQUEST_TYPES.filter((t) => t.urgency !== 'urgent').map((t) => ({
+        label: t.label, detail: t.detail, icon: t.icon, cls: 'help-card ' + t.color,
+        aria: t.label + '. ' + t.detail + '. This can wait.', pick: this.pickType(t),
+      })),
+      reqHeroCls: 'req-hero' + heroTone,
+      reqHeroSpin: spin,
+      reqHeroIcon: (st === 'sending' || st === 'retrying') ? '#i-loader' : (st === 'failed' || st === 'unavailable') ? '#i-alert' : (req ? req.icon : '#i-help'),
+      reqHeading: heading, reqBody: body,
+      childActions: childActions,
+      showTimer: showTimer,
+      showOfflineSteps: st === 'unavailable' || (st === 'failed' && req.reason === 'offline'),
+      timerLabel: timerLeft > 0 ? 'Time left until ' + (resp && resp.by ? resp.by : cgCap) + ' comes' : 'The time is up. Ask again if you still need help.',
+      timerClock: fmtClock(timerLeft),
+      timerAria: 'Time left: ' + fmtClock(timerLeft) + ' minutes',
+      timerPercentNum: timerPct,
+      timerFillStyle: 'width:' + timerPct + '%',
+
+      // adult check
+      pinPrompt: s.pinPrompt, notPinPrompt: !s.pinPrompt, pinError: s.pinError,
+      requestExit: () => {
+        if (!c.requirePin) { this.setState({ screen: 'app' }); return; }
+        this.setState({ pinPrompt: true, pinEntry: '', pinError: false });
+      },
+      cancelPin: () => this.setState({ pinPrompt: false, pinEntry: '', pinError: false }),
+      pinDotsLabel: s.pinEntry.length + ' of 4 digits entered',
+      pinDots: [0, 1, 2, 3].map((i) => ({ cls: i < s.pinEntry.length ? 'on' : '' })),
+      pinKeys: ['1', '2', '3', '4', '5', '6', '7', '8', '9', 'Clear', '0', 'Delete'].map((k) => ({
+        label: k, aria: k === 'Clear' ? 'Clear code' : k === 'Delete' ? 'Delete last digit' : 'Digit ' + k,
+        cls: k === 'Clear' || k === 'Delete' ? 'pin-key wide' : 'pin-key',
+        press: () => {
+          if (k === 'Clear') { this.setState({ pinEntry: '', pinError: false }); return; }
+          if (k === 'Delete') { this.setState((prev) => ({ pinEntry: prev.pinEntry.slice(0, -1), pinError: false })); return; }
+          this.setState((prev) => {
+            const next = (prev.pinEntry + k).slice(0, 4);
+            if (next.length < 4) return { pinEntry: next, pinError: false };
+            if (next === c.pin) return { screen: 'app', pinPrompt: false, pinEntry: '', pinError: false };
+            return { pinEntry: '', pinError: true };
+          });
+        },
+      })),
+    };
+  }
+}
+</script>
+</body>
+</html>
